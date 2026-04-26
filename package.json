@@ -1,0 +1,9 @@
+{
+  "name": "grocery-shopping-app",
+  "private": true,
+  "scripts": {
+    "start": "npm run start --prefix mobile",
+    "start:mobile": "npm run start --prefix mobile",
+    "start:backend": "npm run dev --prefix backend"
+  }
+}
